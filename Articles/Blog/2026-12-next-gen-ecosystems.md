@@ -10,7 +10,7 @@
 
 *Insights from the 2026 Next-Generation Ecosystems Workshop and SC26 Birds-of-a-Feather Session*
 
-Artificial intelligence (AI) is rapidly changing what is possible in scientific computing---from generating and optimizing software to orchestrating complex computational workflows and contributing to scientific reasoning. But realizing the full potential of these advances requires more than powerful AI models and new computing technologies. How must our software ecosystems, collaborative practices, workforce, and institutions evolve to enable trustworthy, sustainable, and innovative scientific discovery? Two community gatherings in 2026 explored these interconnected questions, identifying priorities for collective action and challenging longstanding assumptions about scientific software and the people who develop and use it.
+Artificial intelligence (AI) is rapidly changing what is possible in scientific computing—from generating and optimizing software to orchestrating complex computational workflows and contributing to scientific reasoning. But realizing the full potential of these advances requires more than powerful AI models and new computing technologies. How must our software ecosystems, collaborative practices, workforce, and institutions evolve to enable trustworthy, sustainable, and innovative scientific discovery? Two community gatherings in 2026 explored these interconnected questions, identifying priorities for collective action and challenging longstanding assumptions about scientific software and the people who develop and use it.
 
 ## From challenges to strategies for community action
 
@@ -43,12 +43,12 @@ For the BSSw community, these discussions reinforce the importance of longstandi
 
 The opportunity before us is not simply to do existing work faster, but to rethink how we conduct computational science. This will require experimentation with new software architectures and development practices, new approaches to verification and validation, new models of teamwork and education, and new mechanisms for recognizing and sustaining community contributions.
 
-We encourage members of the scientific computing community to explore the workshop reports, reflect on these emerging questions within their own projects and organizations, and contribute to the ongoing dialogue. Shaping the future of scientific computing is a shared responsibility---and an opportunity to ensure that advances in AI lead not merely to faster science, but to better science.
+We encourage members of the scientific computing community to explore the workshop reports, reflect on these emerging questions within their own projects and organizations, and contribute to the ongoing dialogue. Shaping the future of scientific computing is a shared responsibility—and an opportunity to ensure that advances in AI lead not merely to faster science, but to better science.
 
 ## Further reading
 
-- [2026 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://arxiv.org/abs/2608.26519)
-- [2025 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://arxiv.org/abs/2510.03413)
+- [2026 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://doi.org/10.48550/arXiv.2608.26519)
+- [2025 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://doi.org/10.48550/arXiv.2510.03413)
 - Ecosystems for Scientific Computing in the Age of Artificial Intelligence, IEEE CiSE, 28(2):74-80, April-June 2026, [https://doi.org/10.1109/MCSE.2026.3685068](https://doi.org/10.1109/MCSE.2026.3685068)
 - [SC26 BOF: Ecosystems for Scientific Computing in the Age of AI](https://scecosystems.github.io/SC26BOF.html)
 
@@ -60,6 +60,5 @@ Lois Curfman McInnes is a Senior Computational Scientist at Argonne National Lab
 Publish: yes
 Track: Community
 Pinned: no
-Topics: conferences and workshops, software sustainability, software engineering
-RSS update: 2026-12-15
+Topics: conferences and workshops, strategies for more effective teams, software sustainability
 --->
