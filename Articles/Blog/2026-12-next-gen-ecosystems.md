@@ -54,7 +54,7 @@ We encourage members of the scientific computing community to explore the worksh
 
 ## Author bio
 
-Lois Curfman McInnes is a Senior Computational Scientist at Argonne National Laboratory. Her work focuses on high-performance computational science, with emphasis on scalable numerical libraries and community collaboration toward productive and sustainable software ecosystems, as enabled by a diverse and inclusive workforce. Lois is co-PI of the PESO project.
+Lois Curfman McInnes is a Senior Computational Scientist at Argonne National Laboratory. Her work focuses on advancing scientific computing ecosystems in the age of AI, with an emphasis on high-performance computational science, scalable numerical libraries, and community collaboration to foster productive and sustainable software ecosystems supported by a broad and skilled workforce. Lois is co-PI of the PESO project.
 
 <!---
 Publish: yes
