@@ -6,13 +6,12 @@ Evaluate LLM components in research with the same rigor as any other scientific 
 <!--deck text end-->
 
 #### Contributed by [Caetano Melone](https://github.com/cmelone)
-#### Publication date: Dec 7, 2026
+#### Publication date: Dec 14, 2026
 
 Resource information | Details
 :--- | :---
 Presenters | Daniel Nichols (LLNL), Abhinav Bhatele (University of Maryland), Harshitha Menon (LLNL)
 Tutorial materials | [parallelcodefoundry.github.io/tutorials/sc-2026-llm-eval](https://parallelcodefoundry.github.io/tutorials/sc-2026-llm-eval)
-Session page | [SC26 program: tut165](https://sc26.conference-program.com/presentation/?id=tut165&sess=sess172)
 
 LLMs are now used in HPC research for code generation, translation, debugging, and workflow orchestration.
 Their outputs are non-deterministic and sensitive to prompts and context, so results can be misleading.
@@ -26,9 +25,11 @@ Human involvement in the evaluation of HPC tasks is another potential pitfall: i
 
 For researchers studying the behavior of LLMs for HPC tasks, this tutorial's proposed framework sets a useful standard for quality research by outlining the details necessary for reproducibility, practical usage, and the monetary cost of using LLMs with any proposed methods.
 
+Materials, including the slide deck, interactive examples, and other details, are available at the [tutorial site](https://parallelcodefoundry.github.io/tutorials/sc-2026-llm-eval/).
+
 <!---
 Publish: yes
 Pinned: no
 Topics: AI for better development, Testing, High-performance computing (HPC), Reproducibility
-RSS update: 2026-12-07
+RSS update: 2026-12-14
 --->
