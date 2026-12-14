@@ -2,7 +2,7 @@
 
 **Hero Image:**
 
-- <img src='../../images/2026-next-gen-ecosystems-workshop-collage.png' alt="Collage of photos from the 2026 Next-Generation Ecosystems for Scientific Computing workshop and the SC26 Birds-of-a-Feather session" />
+- <img src='../../images/2026-next-gen-ecosystems-workshop-collage.png' alt="Photos from the 2026 Next-Generation Ecosystems workshop and SC26 BOF session" />
 
 #### Contributed by [Lois Curfman McInnes](https://github.com/curfman)
 
@@ -14,7 +14,7 @@ Artificial intelligence (AI) is rapidly changing what is possible in scientific 
 
 ## From challenges to strategies for community action
 
-The [2026 Workshop on Toward Next-Generation Ecosystems for Scientific Computing](https://bit.ly/next-gen-ecosystems2026), held April 14-16 in Chicago, brought together experts in computational science, high-performance computing (HPC), AI, research software engineering, cognitive and social sciences, and community development. The second in a three-year workshop series, the event built on the findings of the 2025 workshop, moving from identifying challenges and opportunities toward developing strategies for addressing them.
+The [2026 Workshop on Toward Next-Generation Ecosystems for Scientific Computing](https://bit.ly/next-gen-ecosystems2026), held April 14–16 in Chicago, brought together experts in computational science, high-performance computing (HPC), AI, research software engineering, cognitive and social sciences, and community development. The second in a three-year workshop series, the event built on the findings of the 2025 workshop, moving from identifying challenges and opportunities toward developing strategies for addressing them.
 
 Central to the workshop series is socio-technical co-design, which extends the HPC community's successful tradition of co-design across applications, algorithms, software, and hardware to explicitly encompass people, teams, institutions, and community practices. This perspective recognizes that technical innovations and human and organizational capabilities must evolve together.
 
@@ -35,7 +35,7 @@ Participants explored emerging approaches to automated software transformation, 
 
 Verification and validation emerged as particularly pressing concerns. As AI accelerates software generation and computational experimentation, establishing confidence in scientific results may become an increasingly significant bottleneck. Participants expressed contrasting perspectives on the potential for automating verification and validation, the need to verify the verifiers themselves, and where human judgment and accountability remain essential. The discussion also raised questions about scientific credit, reproducibility, security, and whether human oversight enables or constrains fundamentally novel discoveries.
 
-Equally compelling were the implications for scientific teams. AI can help bridge disciplinary knowledge gaps, but it may also diminish the interpersonal exchanges through which researchers build trust, develop shared understanding, and identify new opportunities. How will shifting responsibilities from creating to reviewing scientific products affect professional motivation? How will early-career researchers acquire deep expertise when AI increasingly performs the tasks through which that expertise has traditionally been developed?
+The implications for scientific teams were equally compelling. AI can help bridge disciplinary knowledge gaps, but it may also diminish the interpersonal exchanges through which researchers build trust, develop shared understanding, and identify new opportunities. How will shifting responsibilities from creating to reviewing scientific products affect professional motivation? How will early-career researchers acquire deep expertise when AI increasingly performs the tasks through which that expertise has traditionally been developed?
 
 ## What does this mean for the scientific software community?
 
@@ -49,7 +49,7 @@ We encourage members of the scientific computing community to explore the worksh
 
 - [2026 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://doi.org/10.48550/arXiv.2608.26519)
 - [2025 Workshop Report: Harnessing Community, Software, and AI for Cross-Disciplinary Team Science](https://doi.org/10.48550/arXiv.2510.03413)
-- Ecosystems for Scientific Computing in the Age of Artificial Intelligence, IEEE CiSE, 28(2):74-80, April-June 2026, [https://doi.org/10.1109/MCSE.2026.3685068](https://doi.org/10.1109/MCSE.2026.3685068)
+- "Ecosystems for Scientific Computing in the Age of Artificial Intelligence," *Computing in Science & Engineering*, 28(2):74–80, April–June 2026, [doi:10.1109/MCSE.2026.3685068](https://doi.org/10.1109/MCSE.2026.3685068)
 - [SC26 BOF: Ecosystems for Scientific Computing in the Age of AI](https://scecosystems.github.io/SC26BOF.html)
 
 ## Author bio
