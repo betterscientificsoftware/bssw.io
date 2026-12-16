@@ -6,7 +6,7 @@
 
 #### Contributed by [Lois Curfman McInnes](https://github.com/curfman)
 
-#### Publication date: December 15, 2026
+#### Publication date: December 16, 2026
 
 *Insights from the 2026 Next-Generation Ecosystems Workshop and SC26 Birds-of-a-Feather Session*
 
