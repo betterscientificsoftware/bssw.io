@@ -2,7 +2,7 @@
 
 **Hero Image:**
 
-- <img src='../../images/2026-next-gen-ecosystems-workshop-collage.png' alt="Photos from the 2026 Next-Generation Ecosystems workshop and SC26 BOF session" />
+- <img src='../../images/Blog_2612_NextGenWkshop.png' alt="Photos from the 2026 Next-Generation Ecosystems workshop and SC26 BOF session" />
 
 #### Contributed by [Lois Curfman McInnes](https://github.com/curfman)
 
