@@ -27,7 +27,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 Happy New Year from all of us at BSSw.io!
 
 ## Better Planning:
-* [UX Methods Across the Research Software Lifecycle](https://bssw.io/blog_posts/ux-methods-across-the-research-software-lifecycle), Md. Hasan, S. Simanto and R. Deshmukh.
+* [UX Methods Across the Research Software Lifecycle](https://bssw.io/blog_posts/ux-methods-across-the-research-software-lifecycle), MD. Hasan, S. Simanto and R. Deshmukh.
 * [Tips to Sustain Your Software Beyond the Life of Your Job or Project](https://bssw.io/items/tips-to-sustain-your-software-beyond-the-life-of-your-job-or-project), P. Grubel.
 * [How AI Is Reshaping the Open Source Ecosystem](https://bssw.io/items/how-ai-is-reshaping-the-open-source-ecosystem), R. Gupta.
 * [Designing AI for Human Agency, Not Just Automation](https://bssw.io/blog_posts/designing-ai-for-human-agency-not-just-automation), H. Cohoon.
