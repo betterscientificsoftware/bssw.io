@@ -13,7 +13,7 @@ Our global community of contributors and readers continues to blow us away.
 
 Since we first started back in November 2017, our goal has been simple: help people build better scientific software. 
 We have seen a lot change over the last nine years. 
-We  shared best practices for pieces that make scientific software be efficient and sustainable, figure out remote collaboration together (especially during COVID years), dug into cloud computing, and gave Research Software Engineers the spotlight they deserve. 
+We  shared best practices for pieces that make scientific software be efficient and sustainable, figured out remote collaboration together (especially during COVID years), dug into cloud computing, and gave Research Software Engineers the spotlight they deserve. 
 Through all of it, your willingness to openly share what works and what does not has kept this site running.
 
 Right now, we are watching another huge shift happen with AI. 
@@ -82,7 +82,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 ## Building a better scientific software community through your contributions
 
 At its core, BSSw is a community built on shared experience. 
-Whether you want to write an original blog post, direct folks toward a helpful tool, or spread the word about an upcoming workshop, the BSSw community would love to hear from you.
+Whether you want to write an original blog post, share community news, direct folks toward a helpful tool or spread the word about an upcoming workshop, the BSSw community would love to hear from you.
 You can find all the details on how to get started on our [contribution page](https://bssw.io/pages/what-to-contribute-content-for-better-scientific-software).
 
 Thank you for being part of this group and for helping each other solve tough problems. 
