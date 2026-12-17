@@ -9,7 +9,7 @@ Slide2 L: ../CuratedContent/RigorousEvaluationLLMComponentsHPC.md
 Slide2 R: ../CuratedContent/DiscontinuingSoftwareProjects.md
 Slide3 L: ../Events/hpcbp-102-webinars.md
 Slide3 R: ../Events/2027-05-s3c-conference.md
-Slide4 L: ../Events/2027-02-cass-bof-days.md 
+Slide4 L: ../Events/2027-02-cass-bof-days.md
 Slide4 R: ../CuratedContent/HowClaudeCodeTeamDoesCodeReview.md
 --->
 
