@@ -4,13 +4,13 @@ Software—the foundation of discovery in computational science & engineering—
 
 <!---
 Slide1 L: ../Articles/Blog/2026-12-next-gen-ecosystems.md 
-Slide1 R: ../Articles/Blog/2026-11-bsswf-usrse26.md
-Slide2 L: ../CuratedContent/RigorousEvaluationLLMComponentsHPC.md 
-Slide2 R: ../CuratedContent/DiscontinuingSoftwareProjects.md
-Slide3 L: ../Events/hpcbp-102-webinars.md
-Slide3 R: ../Events/2027-05-s3c-conference.md
-Slide4 L: ../Events/2027-02-cass-bof-days.md
-Slide4 R: ../CuratedContent/HowClaudeCodeTeamDoesCodeReview.md
+Slide1 R: ../CuratedContent/RigorousEvaluationLLMComponentsHPC.md 
+Slide2 L: ../CuratedContent/DiscontinuingSoftwareProjects.md
+Slide2 R: ../Events/hpcbp-102-webinars.md
+Slide3 L: ../Events/2027-05-s3c-conference.md
+Slide3 R: ../Events/2027-02-cass-bof-days.md
+Slide4 L: ../CuratedContent/HowClaudeCodeTeamDoesCodeReview.md
+Slide4 R: ../Articles/Blog/2026-11-bsswf-usrse26.md
 --->
 
 <!---
