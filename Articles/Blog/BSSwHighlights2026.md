@@ -43,12 +43,12 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 * [Modern Memory-Safe C++?](https://bssw.io/blog_posts/modern-memory-safe-c), R. A. Bartlett.
 * [Research Software Engineers in the Age of GenAI: Same Value, Changing Practice](https://bssw.io/blog_posts/research-software-engineers-in-the-age-of-genai-same-value-changing-practice), S. Druskat, M. Barker, I. Cosden et al.
 * [Stuck Writing Software Documentation? Focus on One Good Tutorial](https://bssw.io/blog_posts/stuck-writing-software-documentation-focus-on-one-good-tutorial), P. K. G. Williams.
+* [Guidelines for Respectful Use of AI](https://bssw.io/items/guidelines-for-respectful-use-of-ai), R. Gupta.
 
 ## Better Reliability:
 * [How the Claude Code Team Does Code Review](https://bssw.io/items/how-the-claude-code-team-does-code-review), R. A. Bartlett.
 * [Issues as Source Code](https://bssw.io/blog_posts/issues-as-source-code), M. A. Heroux.
 * [Are We Measuring AI-Assisted Coding Correctly?](https://bssw.io/items/are-we-measuring-ai-assisted-coding-correctly), R. Gupta.
-* [Guidelines for Respectful Use of AI](https://bssw.io/items/guidelines-for-respectful-use-of-ai), R. Gupta.
 * [Using Local AI to Support Reproducibility and Sustainability in Scientific Software](https://bssw.io/blog_posts/using-local-ai-to-support-reproducibility-and-sustainability-in-scientific-software), S. Anwar.
 * [Research Software Sharing, Publication & Distribution Checklists](https://bssw.io/items/research-software-sharing-publication-distribution-checklists), P. Grubel.
 * [Research Software Quality Kit (RSQKit)](https://bssw.io/items/research-software-quality-kit-rsqkit), P. Grubel.
