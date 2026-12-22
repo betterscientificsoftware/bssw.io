@@ -97,7 +97,13 @@ The fellowship program funds are administered by [Sustainable Horizons Institute
 
 ### Are there any restrictions or guidance on how the fellowship funds can be used?
 
-Most institutions have well-established rules for what constitute "allowable" expenses on research grants or contracts.  Generally, these must be followed.
+Fellowship awards are subject to US federal regulations:
+- 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards
+- Federal Acquisition Regulations (FAR), Part 31 Contract Cost Principles and Procedures
+
+In addition, many institutions have well-established rules for what constitute "allowable" expenses on research grants or contracts.  Generally, these must be followed.
+
+Additional guidance for Fellowship awards:
 * The Fellowship is limited to individual applicants, not a team.  The inclusion of other personnel or contracts to others are generally discouraged.  Modest amounts budgeted for support services, such as technical editing or graphical design, may make sense in some cases.
 * Budget justification should include items that are essential to the completion of the proposed project. This may include awardee labor, labor of students or other individuals, supplies, travel, etc.
 * Travel must be well justified in relation to the proposed work.
