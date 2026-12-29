@@ -1,30 +1,31 @@
 # Better Scientific Software: 2026 Highlights
 
 **Hero Image:**
-- <img src="../../images/Blog_2701_YIR.png" />[2026 Highlights]
 
-#### Contributed by [Rinku Gupta](https://github.com/rinkug "Rinku Gupta GitHub Profile")
+- <img src='../../images/Blog_2701_YIR.png' alt="Better Scientific Software 2026 Highlights" />
 
-#### Publication date: January 05, 2027
+#### Contributed by [Rinku Gupta](https://github.com/rinkug)
 
-As 2026 comes to a close, we want to thank everyone who makes BSSw.io what it is today. 
-Our global community of contributors and readers continues to blow us away.
+#### Publication date: January 5, 2027
 
-Since we first started back in November 2017, our goal has been simple: help people build better scientific software. 
-We have seen a lot change over the last nine years. 
-We  shared best practices for pieces that make scientific software be efficient and sustainable, figured out remote collaboration together (especially during COVID years), dug into cloud computing, and gave Research Software Engineers the spotlight they deserve. 
-Through all of it, your willingness to openly share what works and what does not has kept this site running.
+As 2026 comes to a close, we want to thank everyone who makes BSSw.io what it is today.
+Our global community of contributors and readers continues to amaze us.
 
-Right now, we are watching another huge shift happen with AI. 
-It is genuinely interesting to see how these tools are changing the way we write and maintain scientific code. 
-AI brings some amazing opportunities to speed up our daily work, though it also raises real questions about reproducibility and how we keep software reliable over the long haul. 
-None of us have all the answers yet, which is why having a space to compare notes and share honest experiences matters more than ever.
+Since we first started back in November 2017, our goal has been simple: help people build better scientific software.
+We have seen a lot change over the past nine years.
+We shared best practices for making scientific software efficient and sustainable. Together we figured out remote collaboration (especially during the COVID years), dug into cloud computing, and gave Research Software Engineers the spotlight they deserve.
+Through all of it, your willingness to openly share what works and what doesn't has kept this site running.
 
-Below, we have rounded up the posts from 2026 that really clicked with our readers. 
+Right now, we are watching another major shift happen with AI.
+It is interesting to see how these tools are changing the way we write and maintain scientific code.
+AI offers real opportunities to speed up our daily work, but it also raises important questions about reproducibility and long-term software reliability.
+None of us has all the answers yet, which is why having a space to compare notes and share honest experiences matters more than ever.
+
+Below, we have rounded up the posts from 2026 that really clicked with our readers.
 Thank you for sticking with us, sharing your hard-earned lessons, and keeping this community so generous.
 
-## Better Planning:
-* [UX Methods Across the Research Software Lifecycle](https://bssw.io/blog_posts/ux-methods-across-the-research-software-lifecycle), MD. Hasan, S. Simanto and R. Deshmukh.
+## Better Planning
+* [UX Methods Across the Research Software Lifecycle](https://bssw.io/blog_posts/ux-methods-across-the-research-software-lifecycle), Md. Hasan, S. Simanto, and R. Deshmukh.
 * [Designing AI for Human Agency, Not Just Automation](https://bssw.io/blog_posts/designing-ai-for-human-agency-not-just-automation), H. Cohoon.
 * [Research Decision Engineering: Managing Cognitive Load in the Generative Era](https://bssw.io/blog_posts/research-decision-engineering-managing-cognitive-load-in-the-generative-era), D. Bunten.
 * [Survey: Engineers Want to Code, but Spend All Day on Tech Debt](https://bssw.io/items/survey-engineers-want-to-code-but-spend-all-day-on-tech-debt), R. A. Bartlett.
@@ -33,7 +34,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 * [Shaping the Future of Scientific Computing in the Age of AI](https://bssw.io/blog_posts/shaping-the-future-of-scientific-computing-in-the-age-of-ai), L. C. McInnes.
 * [Storytelling as Infrastructure for Systems Change](https://bssw.io/items/storytelling-as-infrastructure-for-systems-change), M. A. Heroux.
 
-## Better Development:
+## Better Development
 * [How AI Is Reshaping the Open Source Ecosystem](https://bssw.io/items/how-ai-is-reshaping-the-open-source-ecosystem), R. Gupta.
 * [Documentation Is the Interface](https://bssw.io/blog_posts/documentation-is-the-interface), V. Bolea, J. Panchumarti, B. Geveci et al.
 * [AI & Humans: Making the Relationship Work](https://bssw.io/items/ai-humans-making-the-relationship-work), K. Beattie.
@@ -44,7 +45,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 * [Stuck Writing Software Documentation? Focus on One Good Tutorial](https://bssw.io/blog_posts/stuck-writing-software-documentation-focus-on-one-good-tutorial), P. K. G. Williams.
 * [Guidelines for Respectful Use of AI](https://bssw.io/items/guidelines-for-respectful-use-of-ai), R. Gupta.
 
-## Better Reliability:
+## Better Reliability
 * [How the Claude Code Team Does Code Review](https://bssw.io/items/how-the-claude-code-team-does-code-review), R. A. Bartlett.
 * [Issues as Source Code](https://bssw.io/blog_posts/issues-as-source-code), M. A. Heroux.
 * [Are We Measuring AI-Assisted Coding Correctly?](https://bssw.io/items/are-we-measuring-ai-assisted-coding-correctly), R. Gupta.
@@ -52,7 +53,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 * [Research Software Sharing, Publication & Distribution Checklists](https://bssw.io/items/research-software-sharing-publication-distribution-checklists), P. Grubel.
 * [Research Software Quality Kit (RSQKit)](https://bssw.io/items/research-software-quality-kit-rsqkit), P. Grubel.
 
-## Better Collaboration:
+## Better Collaboration
 * [Introducing the 2026 BSSw Fellows](https://bssw.io/blog_posts/introducing-the-2026-bssw-fellows), E. Gonsiorowski.
 * [Better Scientific Software: 2025 Highlights](https://bssw.io/blog_posts/better-scientific-software-2025-highlights), R. Gupta.
 * [European Virtual Institute for Research Software Excellence: EVERSE](https://bssw.io/blog_posts/european-virtual-institute-for-research-software-excellence-everse), N. Pechlivanis, F. Psomopoulos, S. Amodeo et al.
@@ -62,41 +63,36 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 * [2025 BSSw Fellows: Projects and Perspectives](https://bssw.io/blog_posts/2025-bssw-fellows-projects-and-perspectives), E. Gonsiorowski, A. Altuntas, J. Buckley-Williams et al.
 * [Research Software Science: Expanding RSE Impact through Scientific Practice](https://bssw.io/items/research-software-science-expanding-rse-impact-through-scientific-practice), R. Gupta.
 
-## Better Performance:
+## Better Performance
 * [The Turing Way: Reproducible and Ethical Science](https://bssw.io/items/the-turing-way-reproducible-and-ethical-science), S. Anwar, J. Brown, and M. C. Miller.
 * [Rigorous Evaluation of LLM Components in HPC Research](https://bssw.io/items/rigorous-evaluation-of-llm-components-in-hpc-research), C. Melone.
 * [Experiences with the Scalable Integration of MOAB and VisIt](https://bssw.io/blog_posts/experiences-with-the-scalable-integration-of-moab-and-visit), I. Grindeanu, V. Mahadevan, and M. C. Miller.
 * [Comparing Scaling Behavior across Diverse Parallel Architectures](https://bssw.io/items/comparing-scaling-behavior-across-diverse-parallel-architectures), M. C. Miller.
 * [Making Debugging MPI Applications a Little Easier](https://bssw.io/blog_posts/making-debugging-mpi-applications-a-little-easier), J. Zhang.
 
-## Better Skills:
+## Better Skills
 * [Tips to Sustain Your Software Beyond the Life of Your Job or Project](https://bssw.io/items/tips-to-sustain-your-software-beyond-the-life-of-your-job-or-project), P. Grubel.
 * [Thank You from the BSSw.io Editorial Team!](https://bssw.io/blog_posts/thank-you-from-the-bssw-io-editorial-team), R. A. Bartlett, K. Beattie, D. E. Bernholdt et al.
 * [Best Practices for HPC Software Developers Webinar Series](https://bssw.io/items/best-practices-for-hpc-software-developers-webinar-series), O. Marques and D. E. Bernholdt.
 * [HiRSE Seminar Series](https://bssw.io/items/hirse-seminar-series), C. Wyatt, R. Speck, and R. Caspart.
 * [Building an Online Learning Toolkit for Git, GitHub, and High-Performance Computing](https://bssw.io/blog_posts/building-an-online-learning-toolkit-for-git-github-and-high-performance-computing), J. Buckley-Williams.
 
+## Help us build a better BSSw community
 
-  
-## Building a better scientific software community through your contributions
-
-At its core, BSSw is a community built on shared experience. 
-Whether you want to write an original blog post, share community news, direct folks toward a helpful tool or spread the word about an upcoming workshop, the BSSw community would love to hear from you.
+At its core, BSSw is a community built on shared experience.
+Whether you want to write an original blog post, share community news, direct people toward a helpful tool, or spread the word about an upcoming workshop, the BSSw community would love to hear from you.
 You can find all the details on how to get started on our [contribution page](https://bssw.io/pages/what-to-contribute-content-for-better-scientific-software).
 
-Thank you for being part of this group and for helping each other solve tough problems. 
-Here is to another year of honest discussions, shared knowledge, and steady progress across the field.
-
+Thank you for being part of this community and for helping each other solve tough problems.
+Here's to another year of honest discussions, shared knowledge, and steady progress across the field.
 
 ## Author bio
-Rinku Gupta is the Editor-in-Chief of the Better Scientific Software site. 
-She has been a part of the high-performance scientific community for two decades and is a researcher in the field of high-performance fault tolerance, resiliency, middleware libraries and programming models. 
-She is passionate about her work in the area of developer productivity and software sustainability; her current focus lies in partnering with the computational science community on these topics to design better scientific software.
+Rinku Gupta is the Editor-in-Chief of the Better Scientific Software site.
+She has been a part of the high-performance scientific community for two decades and is a researcher in the field of high-performance fault tolerance, resiliency, middleware libraries, and programming models.
+She is passionate about her work in the area of developer productivity and software sustainability; her current focus is on partnering with the computational science community on these topics to design better scientific software.
 
 <!---
 Publish: yes
 Track: community
-Pinned: no
-RSS Update: 2026-01-09
 Topics: projects and organizations
 --->

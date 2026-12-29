@@ -97,6 +97,8 @@ RSS update: 2026-05-28
 
 Required fields are `Publish`, `Track`, and `Topics`. `Pinned` is commonly present. `RSS update` is optional and should normally be added only for publication, republishing, or feed-visible updates.
 
+Track and topic values are case-insensitive (for example, `Track: community` and `Track: Community` are equivalent), so do not change their capitalization when editing an existing article.
+
 Common tracks:
 
 - `Community`
