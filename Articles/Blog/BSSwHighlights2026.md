@@ -72,7 +72,7 @@ Thank you for sticking with us, sharing your hard-earned lessons, and keeping th
 
 ## Better Skills:
 * [Tips to Sustain Your Software Beyond the Life of Your Job or Project](https://bssw.io/items/tips-to-sustain-your-software-beyond-the-life-of-your-job-or-project), P. Grubel.
-* [Thank You from the BSSw.io Editorial Team!](https://bssw.io/blog_posts/thank-you-from-the-bssw-io-editorial-team-527eea55-b3d9-40f4-8389-d904bcf578f7), R. A. Bartlett, K. Beattie, D. E. Bernholdt et al.
+* [Thank You from the BSSw.io Editorial Team!](https://bssw.io/blog_posts/thank-you-from-the-bssw-io-editorial-team), R. A. Bartlett, K. Beattie, D. E. Bernholdt et al.
 * [Best Practices for HPC Software Developers Webinar Series](https://bssw.io/items/best-practices-for-hpc-software-developers-webinar-series), O. Marques and D. E. Bernholdt.
 * [HiRSE Seminar Series](https://bssw.io/items/hirse-seminar-series), C. Wyatt, R. Speck, and R. Caspart.
 * [Building an Online Learning Toolkit for Git, GitHub, and High-Performance Computing](https://bssw.io/blog_posts/building-an-online-learning-toolkit-for-git-github-and-high-performance-computing), J. Buckley-Williams.
