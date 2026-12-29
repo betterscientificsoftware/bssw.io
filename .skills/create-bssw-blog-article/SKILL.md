@@ -43,7 +43,7 @@ Article body starts here.
 More content.
 
 <br>
-<img src='../../images/article-figure1.png' class='page lightbox' alt="Short accurate alt text"/>Figure 1: Optional caption.
+<img src='../../images/article-figure1.png' class='page lightbox' alt="Short accurate alt text"/>[Figure 1: Optional caption.]
 <br>
 
 ## Acknowledgements
@@ -73,6 +73,7 @@ For hero-image articles, place the `**Hero Image:**` block immediately after the
 ## Writing Rules
 
 - Keep the title as the only level-one heading. Body sections start at `##`.
+- Use headline style for the title (h1) only. All other section headings (`##` and below) use sentence case: capitalize only the first word and proper nouns or acronyms (for example, `## Keynotes and plenary sessions`, `## BSSw collaboration and fellowship`).
 - Use `#### Contributed by ...` and `#### Publication date: Month D, YYYY` near the top.
 - Use `<!-- begin deck -->` and `<!-- end deck -->` for current blog deck text. Keep the deck to one or two sentences and do not include links. If a hero image is also present and the deck is intentionally retained, leave the deck block in place.
 - Prefer third-person, reader-centered prose. For editorial conversions, preserve author voice while tightening repetition, date references, and unclear transitions.
@@ -123,7 +124,7 @@ Choose a small set of existing topics from `docs/pages/bssw/bssw_content_metadat
 - For body images, use HTML image tags, not Markdown image syntax.
 - Include `class='page lightbox'` for diagrams or detailed figures that should expand; use `class='page'` for ordinary page-width images and `class='logo'` for logos or headshots.
 - Include meaningful `alt` text.
-- Place captions immediately after the image tag and avoid links in captions.
+- Place captions immediately after the image tag, enclosed in square brackets (for example, `<img .../>[Figure 1: Caption text.]`). The brackets are required for the front end to render the text as a caption. Avoid links in captions.
 - Add `<br>` before and after body images unless the following line is a heading.
 
 ## References
