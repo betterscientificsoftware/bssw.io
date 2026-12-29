@@ -31,7 +31,7 @@ Carefully considered team policies are needed to protect everyone's time, not ju
 <!---
 Publish: yes
 Pinned: no
-Topics: artificial-intelligence, software-engineering, collaboration
+Topics: AI for Better Development, Software Process Improvement, Software Engineering
 RSS update: 2026-11-20
 --->
 ```
