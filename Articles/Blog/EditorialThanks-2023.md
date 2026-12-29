@@ -1,4 +1,4 @@
-# Thank You from the BSSw.io Editorial Team!
+# Thank You from your BSSw.io Editorial Team!
 
 **Hero Image:**
 
