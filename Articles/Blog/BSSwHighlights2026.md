@@ -1,7 +1,7 @@
 # Better Scientific Software: 2026 Highlights
 
 **Hero Image:**
-- <img src="../../images/Blog_2701_YIR.jpg" />[2026 Highlights]
+- <img src="../../images/Blog_2701_YIR.png" />[2026 Highlights]
 
 #### Contributed by [Rinku Gupta](https://github.com/rinkug "Rinku Gupta GitHub Profile")
 
